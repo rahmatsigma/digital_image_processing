@@ -39,6 +39,9 @@ This script (`tugas_operasi.m`) demonstrates several core image processing techn
 3. Clone this repository:
 
 Bash
-git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
+git clone [https://github.com/rahmatsigma/digital_image_processing.git]
+
 4. Place your two test images (gambar1.jpg and gambar2.jpg) in the exact same directory as the script.
-5. Run the script tugas_operasi.m via the Octave GUI or command line.
+   
+6. Run the script tugas_operasi.m via the Octave GUI or command line.
+   
